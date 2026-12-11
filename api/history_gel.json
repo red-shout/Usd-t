@@ -3,14 +3,14 @@
   "title": "لاری گرجستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-10 11:41:53",
-  "total_records": 1237,
+  "updated_at": "2026-12-11 05:26:04",
+  "total_records": 1238,
   "latest": {
-    "timestamp": 1796890313,
-    "date": "2026-12-10",
-    "price": 113800,
-    "price_toman": 113800,
-    "price_irr": 1138000
+    "timestamp": 1796954164,
+    "date": "2026-12-11",
+    "price": 113300,
+    "price_toman": 113300,
+    "price_irr": 1133000
   },
   "history": [
     {
@@ -8671,6 +8671,13 @@
       "price": 113800,
       "price_toman": 113800,
       "price_irr": 1138000
+    },
+    {
+      "timestamp": 1796954164,
+      "date": "2026-12-11",
+      "price": 113300,
+      "price_toman": 113300,
+      "price_irr": 1133000
     }
   ]
 }
