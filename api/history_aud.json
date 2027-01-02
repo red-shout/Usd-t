@@ -3,10 +3,10 @@
   "title": "دلار استرالیا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2027-01-02 13:08:19",
+  "updated_at": "2027-01-02 20:06:55",
   "total_records": 1260,
   "latest": {
-    "timestamp": 1798882699,
+    "timestamp": 1798907815,
     "date": "2027-01-02",
     "price": 191700,
     "price_toman": 191700,
@@ -8827,7 +8827,7 @@
       "price_irr": 1933000
     },
     {
-      "timestamp": 1798882699,
+      "timestamp": 1798907815,
       "date": "2027-01-02",
       "price": 191700,
       "price_toman": 191700,
